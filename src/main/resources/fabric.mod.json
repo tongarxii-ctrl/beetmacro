@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "beetmacro",
+  "version": "1.0.0",
+  "name": "BeetMacro",
+  "environment": "client",
+  "entrypoints": { "client": ["beet.BeetMacro"] },
+  "depends": { "minecraft": "1.21.4", "fabricloader": "*", "fabric-api": "*" }
+}
